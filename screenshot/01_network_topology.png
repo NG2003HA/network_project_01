@@ -1,0 +1,39 @@
+# Network Project 01
+
+Cisco Packet Tracer – Unternehmensnetzwerk
+
+## Projektübersicht
+Planung und Implementierung eines kleinen Unternehmensnetzwerks.
+
+## Technologien
+- Cisco Packet Tracer
+- Cisco Router 2911
+- VLAN 10 – MANAGEMENT
+- VLAN 20 – USERS
+- 802.1Q Trunking
+- Router-on-a-Stick
+- Inter-VLAN-Routing
+- DHCP
+- DNS
+- HTTP
+
+## IP-Adressierung
+
+| Gerät | IP-Adresse |
+|---|---|
+| Router VLAN 10 | 192.168.10.1 |
+| Router VLAN 20 | 192.168.20.1 |
+| Server | 192.168.10.10 |
+| PC0 | 192.168.20.104 |
+
+## Tests
+- Gateway-Verbindung erfolgreich
+- Server-Erreichbarkeit erfolgreich
+- DNS-Namensauflösung erfolgreich
+
+## Projektdateien
+- Projekt01_VLAN_Routing.pkt
+- Netzwerkdokumentation.md
+
+## Ziel
+Praktische Kenntnisse in Netzwerktechnik und Systemintegration aufbauen.
